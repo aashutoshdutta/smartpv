@@ -16,7 +16,7 @@ if not DB_PATH.is_absolute():
 KNOWLEDGE_MD_PATH = BASE_DIR / "KNOWLEDGE.md"
 API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash").strip()
 OPENFDA_API_KEY = os.getenv("OPENFDA_API_KEY", "").strip()
 
 OPENFDA_LABEL_URL = "https://api.fda.gov/drug/label.json"

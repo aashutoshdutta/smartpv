@@ -113,11 +113,21 @@ with st.sidebar:
         type="password",
         placeholder="AIza...",
     )
-    selected_model = st.selectbox(
+    model_choice = st.selectbox(
         "Gemini Model",
-        ["gemini-2.5-flash", "gemini-2.5-pro", "gemini-2.0-flash"],
+        [
+            "gemini-3.8-flash",
+            "gemini-4-hydrogen",
+            "gemini-4-neon",
+            "gemini-4-carbon",
+            "Custom...",
+        ],
         index=0,
     )
+    if model_choice == "Custom...":
+        selected_model = st.text_input("Custom Model ID", value="gemini-3.8-flash").strip() or "gemini-3.8-flash"
+    else:
+        selected_model = model_choice
 
 # Fetch filtered drugs
 drugs = _api_get(

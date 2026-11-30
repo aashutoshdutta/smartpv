@@ -85,7 +85,7 @@ def generate_safety_answer(
         }
 
     api_key = (api_key_override or GEMINI_API_KEY or "").strip()
-    model_name = (model_override or GEMINI_MODEL or "gemini-2.5-flash").strip()
+    model_name = (model_override or GEMINI_MODEL or "gemini-3.8-flash").strip()
 
     if not api_key:
         summary_lines = [

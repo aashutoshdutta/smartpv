@@ -11,7 +11,7 @@
 - **Storage & Vector Search:** SQLite (`data/gsk_safety.db`) + `numpy` cosine similarity on `float32` embedding BLOBs. No Docker or external database server required.
   - Uses Gemini embeddings (`gemini-embedding-001` / `text-embedding-004`) when `GEMINI_API_KEY` is configured.
   - Automatically falls back to deterministic local TF-IDF / token-hashing embeddings when running without an API key.
-- **LLM Chatbot:** Google GenAI SDK (`google-genai`), defaulting to `gemini-2.5-flash` for low-latency, low-token RAG synthesis.
+- **LLM Chatbot:** Google GenAI SDK (`google-genai`), defaulting to `gemini-3.8-flash` for low-latency, low-token RAG synthesis.
 
 ---
 
